@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "params": 3085938688,
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "peak_allocated": 6306735616,
+  "weights_bytes": 6171877376,
+  "ms_p50_p95": [
+    39.420500019332394,
+    60.90977000130805
+  ],
+  "sha256": "94af1c0f654312300c11b90ca2903b507ad9ceddd4ba45c4a8eeba4970a64007"
+}

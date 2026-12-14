@@ -1,0 +1,31 @@
+# EPI-MiniCY4. See README for the pinout source.
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY top
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name GENERATE_RBF_FILE ON
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+set_global_assignment -name VERILOG_FILE rtl/uart.v
+set_global_assignment -name VERILOG_FILE rtl/classifier.v
+set_global_assignment -name VERILOG_FILE rtl/top.v
+set_global_assignment -name SDC_FILE board/timing.sdc
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to *
+set_location_assignment PIN_E1 -to clk
+set_location_assignment PIN_J14 -to key_n
+set_location_assignment PIN_F14 -to rx
+set_location_assignment PIN_F13 -to tx
+set_location_assignment PIN_D9 -to seg[7]
+set_location_assignment PIN_E10 -to seg[6]
+set_location_assignment PIN_E8 -to seg[5]
+set_location_assignment PIN_D11 -to seg[4]
+set_location_assignment PIN_C8 -to seg[3]
+set_location_assignment PIN_D8 -to seg[2]
+set_location_assignment PIN_E9 -to seg[1]
+set_location_assignment PIN_C9 -to seg[0]
+set_location_assignment PIN_C14 -to sel_n[0]
+set_location_assignment PIN_D14 -to sel_n[1]
+set_location_assignment PIN_G11 -to sel_n[2]
+set_location_assignment PIN_F11 -to sel_n[3]
+set_location_assignment PIN_C11 -to sel_n[4]
+set_location_assignment PIN_D12 -to sel_n[5]

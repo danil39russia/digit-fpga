@@ -1,0 +1,5 @@
+# For training and teacher inference. Python 3.12. Install a CUDA build for Qwen.
+numpy==2.2.6
+torch==2.11.0
+transformers==4.57.1
+pyserial==3.5; sys_platform=="win32"

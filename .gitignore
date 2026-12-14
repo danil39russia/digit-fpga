@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.qws
+db/
+incremental_db/
+output_files/
+tests/input.txt
+tests/test_frames.txt
+*.log
+*.bak
+*.vvp
+~$*.pptx
+/output/slides/FPGA-20KiB.pptx

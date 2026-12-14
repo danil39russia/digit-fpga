@@ -1,0 +1,12 @@
+# Stop before the experimental Intel backend's M9K INIT conversion.
+# Keep the mapped M9K cells intact. For resource estimates only.
+read_verilog rtl/*.v
+synth_intel -family cycloneive -top top -run begin:map_bram
+check -assert
+memory_bram -rules +/intel/common/brams_m9k.txt
+memory_map
+techmap
+opt
+abc -lut 4
+clean
+stat

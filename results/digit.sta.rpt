@@ -1,0 +1,1229 @@
+Timing Analyzer report for digit
+Mon Dec 14 14:24:54 2026
+Quartus Prime Version 21.1.1 Build 850 06/23/2022 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Parallel Compilation
+  4. SDC File List
+  5. Clocks
+  6. Slow 1200mV 85C Model Fmax Summary
+  7. Timing Closure Recommendations
+  8. Slow 1200mV 85C Model Setup Summary
+  9. Slow 1200mV 85C Model Hold Summary
+ 10. Slow 1200mV 85C Model Recovery Summary
+ 11. Slow 1200mV 85C Model Removal Summary
+ 12. Slow 1200mV 85C Model Minimum Pulse Width Summary
+ 13. Slow 1200mV 85C Model Setup: 'clk'
+ 14. Slow 1200mV 85C Model Hold: 'clk'
+ 15. Slow 1200mV 85C Model Metastability Summary
+ 16. Slow 1200mV 0C Model Fmax Summary
+ 17. Slow 1200mV 0C Model Setup Summary
+ 18. Slow 1200mV 0C Model Hold Summary
+ 19. Slow 1200mV 0C Model Recovery Summary
+ 20. Slow 1200mV 0C Model Removal Summary
+ 21. Slow 1200mV 0C Model Minimum Pulse Width Summary
+ 22. Slow 1200mV 0C Model Setup: 'clk'
+ 23. Slow 1200mV 0C Model Hold: 'clk'
+ 24. Slow 1200mV 0C Model Metastability Summary
+ 25. Fast 1200mV 0C Model Setup Summary
+ 26. Fast 1200mV 0C Model Hold Summary
+ 27. Fast 1200mV 0C Model Recovery Summary
+ 28. Fast 1200mV 0C Model Removal Summary
+ 29. Fast 1200mV 0C Model Minimum Pulse Width Summary
+ 30. Fast 1200mV 0C Model Setup: 'clk'
+ 31. Fast 1200mV 0C Model Hold: 'clk'
+ 32. Fast 1200mV 0C Model Metastability Summary
+ 33. Multicorner Timing Analysis Summary
+ 34. Board Trace Model Assignments
+ 35. Input Transition Times
+ 36. Signal Integrity Metrics (Slow 1200mv 0c Model)
+ 37. Signal Integrity Metrics (Slow 1200mv 85c Model)
+ 38. Signal Integrity Metrics (Fast 1200mv 0c Model)
+ 39. Setup Transfers
+ 40. Hold Transfers
+ 41. Report TCCS
+ 42. Report RSKM
+ 43. Unconstrained Paths Summary
+ 44. Clock Status Summary
+ 45. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2022  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++-----------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                     ;
++-----------------------+-----------------------------------------------------+
+; Quartus Prime Version ; Version 21.1.1 Build 850 06/23/2022 SJ Lite Edition ;
+; Timing Analyzer       ; Legacy Timing Analyzer                              ;
+; Revision Name         ; digit                                               ;
+; Device Family         ; Cyclone IV E                                        ;
+; Device Name           ; EP4CE6F17C8                                         ;
+; Timing Models         ; Final                                               ;
+; Delay Model           ; Combined                                            ;
+; Rise/Fall Delays      ; Enabled                                             ;
++-----------------------+-----------------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 32          ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.07        ;
+; Maximum used               ; 4           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   3.2%      ;
+;     Processors 3-4         ;   1.8%      ;
++----------------------------+-------------+
+
+
++------------------------------------------------------+
+; SDC File List                                        ;
++------------------+--------+--------------------------+
+; SDC File Path    ; Status ; Read at                  ;
++------------------+--------+--------------------------+
+; board/timing.sdc ; OK     ; Mon Dec 14 14:24:53 2026 ;
++------------------+--------+--------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                          ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; Clock Name ; Type ; Period ; Frequency ; Rise  ; Fall   ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; clk        ; Base ; 20.000 ; 50.0 MHz  ; 0.000 ; 10.000 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { clk } ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+
+
++-------------------------------------------------+
+; Slow 1200mV 85C Model Fmax Summary              ;
++-----------+-----------------+------------+------+
+; Fmax      ; Restricted Fmax ; Clock Name ; Note ;
++-----------+-----------------+------------+------+
+; 80.84 MHz ; 80.84 MHz       ; clk        ;      ;
++-----------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
+----------------------------------
+; Timing Closure Recommendations ;
+----------------------------------
+HTML report is unavailable in plain text report export.
+
+
++-------------------------------------+
+; Slow 1200mV 85C Model Setup Summary ;
++-------+-------+---------------------+
+; Clock ; Slack ; End Point TNS       ;
++-------+-------+---------------------+
+; clk   ; 7.630 ; 0.000               ;
++-------+-------+---------------------+
+
+
++------------------------------------+
+; Slow 1200mV 85C Model Hold Summary ;
++-------+-------+--------------------+
+; Clock ; Slack ; End Point TNS      ;
++-------+-------+--------------------+
+; clk   ; 0.440 ; 0.000              ;
++-------+-------+--------------------+
+
+
+------------------------------------------
+; Slow 1200mV 85C Model Recovery Summary ;
+------------------------------------------
+No paths to report.
+
+
+-----------------------------------------
+; Slow 1200mV 85C Model Removal Summary ;
+-----------------------------------------
+No paths to report.
+
+
++---------------------------------------------------+
+; Slow 1200mV 85C Model Minimum Pulse Width Summary ;
++-------+-------+-----------------------------------+
+; Clock ; Slack ; End Point TNS                     ;
++-------+-------+-----------------------------------+
+; clk   ; 9.594 ; 0.000                             ;
++-------+-------+-----------------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Setup: 'clk'                                                                                                     ;
++-------+-----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                   ; To Node                    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; 7.630 ; classifier:model|a[0]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.080     ; 12.291     ;
+; 7.782 ; classifier:model|a[2]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.082     ; 12.137     ;
+; 8.201 ; classifier:model|a[5]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.082     ; 11.718     ;
+; 8.221 ; classifier:model|a[0]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.080     ; 11.700     ;
+; 8.282 ; classifier:model|a[3]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.082     ; 11.637     ;
+; 8.344 ; classifier:model|a[1]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.082     ; 11.575     ;
+; 8.355 ; classifier:model|a[4]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.082     ; 11.564     ;
+; 8.373 ; classifier:model|a[2]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.082     ; 11.546     ;
+; 8.792 ; classifier:model|a[5]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.082     ; 11.127     ;
+; 8.873 ; classifier:model|a[0]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.080     ; 11.048     ;
+; 8.873 ; classifier:model|a[3]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.082     ; 11.046     ;
+; 8.935 ; classifier:model|a[1]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.984     ;
+; 8.939 ; classifier:model|a[6]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.082     ; 10.980     ;
+; 8.946 ; classifier:model|a[4]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.973     ;
+; 9.009 ; classifier:model|acc[0][2]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.079     ; 10.913     ;
+; 9.013 ; classifier:model|idx[1]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.080     ; 10.908     ;
+; 9.025 ; classifier:model|a[2]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.894     ;
+; 9.074 ; classifier:model|acc[0][2]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.083     ; 10.844     ;
+; 9.078 ; classifier:model|idx[1]     ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.084     ; 10.839     ;
+; 9.092 ; classifier:model|acc[0][2]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.083     ; 10.826     ;
+; 9.096 ; classifier:model|idx[1]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.084     ; 10.821     ;
+; 9.233 ; classifier:model|b[1]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.080     ; 10.688     ;
+; 9.322 ; classifier:model|b[0]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.080     ; 10.599     ;
+; 9.324 ; classifier:model|acc[0][2]  ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.079     ; 10.598     ;
+; 9.328 ; classifier:model|idx[1]     ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.080     ; 10.593     ;
+; 9.335 ; classifier:model|acc[0][2]  ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.079     ; 10.587     ;
+; 9.336 ; classifier:model|acc[0][2]  ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.079     ; 10.586     ;
+; 9.339 ; classifier:model|idx[1]     ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.080     ; 10.582     ;
+; 9.340 ; classifier:model|idx[1]     ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.581     ;
+; 9.344 ; classifier:model|acc[0][2]  ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.079     ; 10.578     ;
+; 9.348 ; classifier:model|idx[1]     ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.080     ; 10.573     ;
+; 9.361 ; classifier:model|idx[0]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.080     ; 10.560     ;
+; 9.381 ; classifier:model|acc[0][2]  ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.077     ; 10.543     ;
+; 9.385 ; classifier:model|idx[1]     ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.078     ; 10.538     ;
+; 9.401 ; classifier:model|acc[2][3]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.076     ; 10.524     ;
+; 9.402 ; classifier:model|acc[0][2]  ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.077     ; 10.522     ;
+; 9.406 ; classifier:model|idx[1]     ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.078     ; 10.517     ;
+; 9.426 ; classifier:model|idx[0]     ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.084     ; 10.491     ;
+; 9.444 ; classifier:model|a[5]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.475     ;
+; 9.444 ; classifier:model|idx[0]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.084     ; 10.473     ;
+; 9.466 ; classifier:model|acc[2][3]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.455     ;
+; 9.470 ; classifier:model|acc[0][2]  ; classifier:model|best[3]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.451     ;
+; 9.474 ; classifier:model|idx[1]     ; classifier:model|best[3]   ; clk          ; clk         ; 20.000       ; -0.081     ; 10.446     ;
+; 9.484 ; classifier:model|acc[2][3]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.437     ;
+; 9.505 ; classifier:model|acc[0][2]  ; classifier:model|best[2]   ; clk          ; clk         ; 20.000       ; -0.077     ; 10.419     ;
+; 9.509 ; classifier:model|idx[1]     ; classifier:model|best[2]   ; clk          ; clk         ; 20.000       ; -0.078     ; 10.414     ;
+; 9.517 ; classifier:model|acc[0][2]  ; classifier:model|best[0]   ; clk          ; clk         ; 20.000       ; -0.077     ; 10.407     ;
+; 9.521 ; classifier:model|idx[1]     ; classifier:model|best[0]   ; clk          ; clk         ; 20.000       ; -0.078     ; 10.402     ;
+; 9.525 ; classifier:model|a[3]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.394     ;
+; 9.530 ; classifier:model|a[6]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.389     ;
+; 9.551 ; classifier:model|a[0]       ; classifier:model|addr[7]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.370     ;
+; 9.569 ; classifier:model|acc[4][0]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.084     ; 10.348     ;
+; 9.577 ; classifier:model|idx[3]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.080     ; 10.344     ;
+; 9.581 ; classifier:model|acc[0][2]  ; classifier:model|best[10]  ; clk          ; clk         ; 20.000       ; -0.077     ; 10.343     ;
+; 9.585 ; classifier:model|idx[1]     ; classifier:model|best[10]  ; clk          ; clk         ; 20.000       ; -0.078     ; 10.338     ;
+; 9.587 ; classifier:model|a[1]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.332     ;
+; 9.598 ; classifier:model|b[3]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.080     ; 10.323     ;
+; 9.598 ; classifier:model|a[4]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.321     ;
+; 9.603 ; classifier:model|acc[0][2]  ; classifier:model|best[12]  ; clk          ; clk         ; 20.000       ; -0.081     ; 10.317     ;
+; 9.607 ; classifier:model|idx[1]     ; classifier:model|best[12]  ; clk          ; clk         ; 20.000       ; -0.082     ; 10.312     ;
+; 9.608 ; classifier:model|acc[0][2]  ; classifier:model|best[11]  ; clk          ; clk         ; 20.000       ; -0.081     ; 10.312     ;
+; 9.609 ; classifier:model|acc[2][10] ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.076     ; 10.316     ;
+; 9.612 ; classifier:model|idx[1]     ; classifier:model|best[11]  ; clk          ; clk         ; 20.000       ; -0.082     ; 10.307     ;
+; 9.630 ; classifier:model|acc[2][0]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.076     ; 10.295     ;
+; 9.634 ; classifier:model|acc[4][0]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.088     ; 10.279     ;
+; 9.642 ; classifier:model|idx[3]     ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.084     ; 10.275     ;
+; 9.646 ; classifier:model|acc[5][4]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.078     ; 10.277     ;
+; 9.652 ; classifier:model|acc[4][0]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.088     ; 10.261     ;
+; 9.660 ; classifier:model|idx[3]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.084     ; 10.257     ;
+; 9.674 ; classifier:model|acc[2][10] ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.247     ;
+; 9.676 ; classifier:model|idx[0]     ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.080     ; 10.245     ;
+; 9.683 ; classifier:model|acc[0][2]  ; classifier:model|winner[2] ; clk          ; clk         ; 20.000       ; -0.080     ; 10.238     ;
+; 9.687 ; classifier:model|acc[0][2]  ; classifier:model|best[13]  ; clk          ; clk         ; 20.000       ; -0.083     ; 10.231     ;
+; 9.687 ; classifier:model|idx[0]     ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.080     ; 10.234     ;
+; 9.687 ; classifier:model|idx[1]     ; classifier:model|winner[2] ; clk          ; clk         ; 20.000       ; -0.081     ; 10.233     ;
+; 9.688 ; classifier:model|idx[0]     ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.233     ;
+; 9.691 ; classifier:model|a[7]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.082     ; 10.228     ;
+; 9.691 ; classifier:model|idx[1]     ; classifier:model|best[13]  ; clk          ; clk         ; 20.000       ; -0.084     ; 10.226     ;
+; 9.692 ; classifier:model|acc[2][10] ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.229     ;
+; 9.695 ; classifier:model|acc[2][0]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.226     ;
+; 9.696 ; classifier:model|idx[0]     ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.080     ; 10.225     ;
+; 9.703 ; classifier:model|a[2]       ; classifier:model|addr[7]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.216     ;
+; 9.711 ; classifier:model|acc[5][4]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.208     ;
+; 9.713 ; classifier:model|acc[2][0]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.208     ;
+; 9.716 ; classifier:model|acc[2][3]  ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.076     ; 10.209     ;
+; 9.727 ; classifier:model|acc[2][3]  ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.076     ; 10.198     ;
+; 9.728 ; classifier:model|acc[2][3]  ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.076     ; 10.197     ;
+; 9.729 ; classifier:model|acc[5][4]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.082     ; 10.190     ;
+; 9.730 ; classifier:model|acc[0][2]  ; classifier:model|best[14]  ; clk          ; clk         ; 20.000       ; -0.083     ; 10.188     ;
+; 9.733 ; classifier:model|idx[0]     ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.078     ; 10.190     ;
+; 9.734 ; classifier:model|idx[1]     ; classifier:model|best[14]  ; clk          ; clk         ; 20.000       ; -0.084     ; 10.183     ;
+; 9.736 ; classifier:model|acc[2][3]  ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.076     ; 10.189     ;
+; 9.742 ; classifier:model|acc[0][2]  ; classifier:model|best[7]   ; clk          ; clk         ; 20.000       ; -0.078     ; 10.181     ;
+; 9.743 ; classifier:model|acc[0][2]  ; classifier:model|best[8]   ; clk          ; clk         ; 20.000       ; -0.078     ; 10.180     ;
+; 9.746 ; classifier:model|idx[1]     ; classifier:model|best[7]   ; clk          ; clk         ; 20.000       ; -0.079     ; 10.176     ;
+; 9.747 ; classifier:model|idx[1]     ; classifier:model|best[8]   ; clk          ; clk         ; 20.000       ; -0.079     ; 10.175     ;
+; 9.754 ; classifier:model|idx[0]     ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.078     ; 10.169     ;
+; 9.762 ; classifier:model|b[1]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.080     ; 10.159     ;
+; 9.773 ; classifier:model|acc[2][3]  ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.074     ; 10.154     ;
+; 9.789 ; classifier:model|acc[0][0]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.079     ; 10.133     ;
++-------+-----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Hold: 'clk'                                                                                                                                                                                 ;
++-------+-----------------------------+-------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                   ; To Node                                                                                               ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------+-------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.440 ; classifier:model|addr[3]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.477      ; 1.171      ;
+; 0.446 ; classifier:model|addr[7]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.477      ; 1.177      ;
+; 0.448 ; classifier:model|addr[0]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.477      ; 1.179      ;
+; 0.451 ; classifier:model|addr[8]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.477      ; 1.182      ;
+; 0.452 ; classifier:model|addr[1]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.477      ; 1.183      ;
+; 0.453 ; classifier:model|winner[0]  ; classifier:model|winner[0]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|winner[2]  ; classifier:model|winner[2]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|winner[3]  ; classifier:model|winner[3]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|winner[1]  ; classifier:model|winner[1]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[0]    ; classifier:model|best[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[1]    ; classifier:model|best[1]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[2]    ; classifier:model|best[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[3]    ; classifier:model|best[3]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[4]    ; classifier:model|best[4]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[5]    ; classifier:model|best[5]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[6]    ; classifier:model|best[6]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[7]    ; classifier:model|best[7]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[8]    ; classifier:model|best[8]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[9]    ; classifier:model|best[9]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[10]   ; classifier:model|best[10]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[11]   ; classifier:model|best[11]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[12]   ; classifier:model|best[12]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[13]   ; classifier:model|best[13]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[14]   ; classifier:model|best[14]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|best[15]   ; classifier:model|best[15]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|idx[3]     ; classifier:model|idx[3]                                                                               ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|state.MAX  ; classifier:model|state.MAX                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|idx[2]     ; classifier:model|idx[2]                                                                               ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|idx[1]     ; classifier:model|idx[1]                                                                               ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|idx[0]     ; classifier:model|idx[0]                                                                               ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; classifier:model|last       ; classifier:model|last                                                                                 ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; uart_rx:receiver|step[1]    ; uart_rx:receiver|step[1]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; uart_rx:receiver|step[2]    ; uart_rx:receiver|step[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; uart_rx:receiver|step[3]    ; uart_rx:receiver|step[3]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.453 ; uart_rx:receiver|step[0]    ; uart_rx:receiver|step[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.746      ;
+; 0.454 ; uart_tx:sender|remain[0]    ; uart_tx:sender|remain[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.080      ; 0.746      ;
+; 0.454 ; uart_tx:sender|remain[2]    ; uart_tx:sender|remain[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.080      ; 0.746      ;
+; 0.456 ; classifier:model|addr[5]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.477      ; 1.187      ;
+; 0.490 ; classifier:model|addr[0]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a28~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.476      ; 1.220      ;
+; 0.491 ; uart_tx:sender|timer[9]     ; uart_tx:sender|timer[9]                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 0.783      ;
+; 0.499 ; classifier:model|count[6]   ; classifier:model|count[6]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.792      ;
+; 0.500 ; uart_tx:sender|bits[1]      ; uart_tx:sender|bits[0]                                                                                ; clk          ; clk         ; 0.000        ; 0.081      ; 0.793      ;
+; 0.501 ; uart_tx:sender|bits[2]      ; uart_tx:sender|bits[1]                                                                                ; clk          ; clk         ; 0.000        ; 0.081      ; 0.794      ;
+; 0.501 ; uart_tx:sender|bits[4]      ; uart_tx:sender|bits[3]                                                                                ; clk          ; clk         ; 0.000        ; 0.081      ; 0.794      ;
+; 0.501 ; uart_tx:sender|bits[6]      ; uart_tx:sender|bits[5]                                                                                ; clk          ; clk         ; 0.000        ; 0.081      ; 0.794      ;
+; 0.501 ; uart_tx:sender|bits[8]      ; uart_tx:sender|bits[7]                                                                                ; clk          ; clk         ; 0.000        ; 0.081      ; 0.794      ;
+; 0.507 ; select[4]                   ; select[5]                                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.800      ;
+; 0.507 ; select[1]                   ; select[2]                                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.800      ;
+; 0.508 ; select[3]                   ; select[4]                                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.801      ;
+; 0.509 ; select[0]                   ; select[1]                                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.802      ;
+; 0.509 ; select[5]                   ; select[0]                                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.802      ;
+; 0.517 ; tick[12]                    ; tick[12]                                                                                              ; clk          ; clk         ; 0.000        ; 0.080      ; 0.809      ;
+; 0.532 ; startup[3]                  ; uart_rx:receiver|sync                                                                                 ; clk          ; clk         ; 0.000        ; 0.081      ; 0.825      ;
+; 0.535 ; startup[3]                  ; uart_rx:receiver|meta                                                                                 ; clk          ; clk         ; 0.000        ; 0.081      ; 0.828      ;
+; 0.556 ; classifier:model|state.READ ; classifier:model|best[4]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.849      ;
+; 0.558 ; classifier:model|state.READ ; classifier:model|best[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.851      ;
+; 0.559 ; classifier:model|state.READ ; classifier:model|best[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.081      ; 0.852      ;
+; 0.642 ; uart_tx:sender|bits[7]      ; uart_tx:sender|bits[6]                                                                                ; clk          ; clk         ; 0.000        ; 0.081      ; 0.935      ;
+; 0.649 ; select[2]                   ; select[3]                                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.942      ;
+; 0.652 ; classifier:model|winner[1]  ; classifier:model|digit[1]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.945      ;
+; 0.653 ; classifier:model|winner[3]  ; classifier:model|digit[3]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 0.946      ;
+; 0.682 ; classifier:model|acc[6][15] ; classifier:model|acc[6][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.080      ; 0.974      ;
+; 0.682 ; classifier:model|acc[7][15] ; classifier:model|acc[7][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.081      ; 0.975      ;
+; 0.685 ; classifier:model|acc[4][15] ; classifier:model|acc[4][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.081      ; 0.978      ;
+; 0.689 ; classifier:model|acc[3][15] ; classifier:model|acc[3][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.081      ; 0.982      ;
+; 0.698 ; startup[1]                  ; startup[2]                                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 0.991      ;
+; 0.702 ; startup[2]                  ; startup[3]                                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 0.995      ;
+; 0.702 ; startup[0]                  ; startup[1]                                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 0.995      ;
+; 0.713 ; uart_rx:receiver|data[6]    ; classifier:model|b[6]                                                                                 ; clk          ; clk         ; 0.000        ; 0.081      ; 1.006      ;
+; 0.724 ; uart_rx:receiver|data[4]    ; uart_rx:receiver|data[3]                                                                              ; clk          ; clk         ; 0.000        ; 0.082      ; 1.018      ;
+; 0.729 ; uart_tx:sender|remain[1]    ; uart_tx:sender|remain[1]                                                                              ; clk          ; clk         ; 0.000        ; 0.080      ; 1.021      ;
+; 0.741 ; uart_tx:sender|bits[3]      ; uart_tx:sender|bits[2]                                                                                ; clk          ; clk         ; 0.000        ; 0.081      ; 1.034      ;
+; 0.742 ; uart_tx:sender|bits[5]      ; uart_tx:sender|bits[4]                                                                                ; clk          ; clk         ; 0.000        ; 0.081      ; 1.035      ;
+; 0.742 ; uart_rx:receiver|meta       ; uart_rx:receiver|sync                                                                                 ; clk          ; clk         ; 0.000        ; 0.081      ; 1.035      ;
+; 0.744 ; uart_tx:sender|timer[8]     ; uart_tx:sender|timer[8]                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.036      ;
+; 0.744 ; tick[1]                     ; tick[1]                                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.036      ;
+; 0.745 ; uart_tx:sender|timer[6]     ; uart_tx:sender|timer[6]                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.037      ;
+; 0.746 ; classifier:model|count[3]   ; classifier:model|count[3]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 1.039      ;
+; 0.747 ; classifier:model|count[1]   ; classifier:model|count[1]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 1.040      ;
+; 0.748 ; uart_tx:sender|timer[4]     ; uart_tx:sender|timer[4]                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.040      ;
+; 0.748 ; tick[2]                     ; tick[2]                                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.040      ;
+; 0.749 ; uart_tx:sender|timer[3]     ; uart_tx:sender|timer[3]                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.041      ;
+; 0.749 ; uart_tx:sender|timer[5]     ; uart_tx:sender|timer[5]                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.041      ;
+; 0.749 ; classifier:model|count[2]   ; classifier:model|count[2]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 1.042      ;
+; 0.753 ; classifier:model|count[5]   ; classifier:model|count[5]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 1.046      ;
+; 0.755 ; tick[7]                     ; tick[7]                                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.047      ;
+; 0.756 ; classifier:model|count[4]   ; classifier:model|count[4]                                                                             ; clk          ; clk         ; 0.000        ; 0.081      ; 1.049      ;
+; 0.756 ; tick[5]                     ; tick[5]                                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.048      ;
+; 0.756 ; tick[4]                     ; tick[4]                                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.048      ;
+; 0.758 ; tick[6]                     ; tick[6]                                                                                               ; clk          ; clk         ; 0.000        ; 0.080      ; 1.050      ;
+; 0.762 ; classifier:model|acc[3][6]  ; classifier:model|acc[3][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
+; 0.762 ; classifier:model|acc[2][6]  ; classifier:model|acc[2][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
+; 0.762 ; classifier:model|acc[5][6]  ; classifier:model|acc[5][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
+; 0.762 ; classifier:model|acc[4][6]  ; classifier:model|acc[4][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
+; 0.762 ; classifier:model|acc[7][6]  ; classifier:model|acc[7][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
+; 0.762 ; classifier:model|acc[9][6]  ; classifier:model|acc[9][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
+; 0.762 ; classifier:model|acc[2][2]  ; classifier:model|acc[2][2]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
+; 0.762 ; classifier:model|acc[3][2]  ; classifier:model|acc[3][2]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
+; 0.762 ; classifier:model|acc[7][2]  ; classifier:model|acc[7][2]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
+; 0.762 ; classifier:model|acc[5][2]  ; classifier:model|acc[5][2]                                                                            ; clk          ; clk         ; 0.000        ; 0.081      ; 1.055      ;
++-------+-----------------------------+-------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
+-----------------------------------------------
+; Slow 1200mV 85C Model Metastability Summary ;
+-----------------------------------------------
+The design MTBF is not calculated because there are no specified synchronizers in the design.
+Number of Synchronizer Chains Found: 1
+Shortest Synchronizer Chain: 4 Registers
+Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+Worst Case Available Settling Time: 70.590 ns
+
+
+
+
++-------------------------------------------------+
+; Slow 1200mV 0C Model Fmax Summary               ;
++-----------+-----------------+------------+------+
+; Fmax      ; Restricted Fmax ; Clock Name ; Note ;
++-----------+-----------------+------------+------+
+; 87.19 MHz ; 87.19 MHz       ; clk        ;      ;
++-----------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++------------------------------------+
+; Slow 1200mV 0C Model Setup Summary ;
++-------+-------+--------------------+
+; Clock ; Slack ; End Point TNS      ;
++-------+-------+--------------------+
+; clk   ; 8.531 ; 0.000              ;
++-------+-------+--------------------+
+
+
++-----------------------------------+
+; Slow 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; clk   ; 0.401 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Slow 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Slow 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++--------------------------------------------------+
+; Slow 1200mV 0C Model Minimum Pulse Width Summary ;
++-------+-------+----------------------------------+
+; Clock ; Slack ; End Point TNS                    ;
++-------+-------+----------------------------------+
+; clk   ; 9.596 ; 0.000                            ;
++-------+-------+----------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Setup: 'clk'                                                                                                       ;
++--------+-----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                   ; To Node                    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; 8.531  ; classifier:model|a[0]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.071     ; 11.400     ;
+; 8.667  ; classifier:model|a[2]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.071     ; 11.264     ;
+; 8.981  ; classifier:model|a[0]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.071     ; 10.950     ;
+; 9.071  ; classifier:model|a[5]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.071     ; 10.860     ;
+; 9.117  ; classifier:model|a[2]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.071     ; 10.814     ;
+; 9.170  ; classifier:model|a[3]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.071     ; 10.761     ;
+; 9.275  ; classifier:model|a[1]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.071     ; 10.656     ;
+; 9.285  ; classifier:model|a[4]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.071     ; 10.646     ;
+; 9.521  ; classifier:model|a[5]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.071     ; 10.410     ;
+; 9.561  ; classifier:model|a[0]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.071     ; 10.370     ;
+; 9.620  ; classifier:model|a[3]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.071     ; 10.311     ;
+; 9.697  ; classifier:model|a[2]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.071     ; 10.234     ;
+; 9.725  ; classifier:model|a[1]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.071     ; 10.206     ;
+; 9.735  ; classifier:model|a[4]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.071     ; 10.196     ;
+; 9.738  ; classifier:model|idx[1]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.071     ; 10.193     ;
+; 9.750  ; classifier:model|acc[0][2]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.069     ; 10.183     ;
+; 9.800  ; classifier:model|idx[1]     ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.074     ; 10.128     ;
+; 9.808  ; classifier:model|idx[1]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.074     ; 10.120     ;
+; 9.810  ; classifier:model|a[6]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.071     ; 10.121     ;
+; 9.812  ; classifier:model|acc[0][2]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.072     ; 10.118     ;
+; 9.820  ; classifier:model|acc[0][2]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.072     ; 10.110     ;
+; 10.001 ; classifier:model|idx[1]     ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.071     ; 9.930      ;
+; 10.001 ; classifier:model|idx[0]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.071     ; 9.930      ;
+; 10.013 ; classifier:model|acc[0][2]  ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.069     ; 9.920      ;
+; 10.028 ; classifier:model|idx[1]     ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.071     ; 9.903      ;
+; 10.029 ; classifier:model|idx[1]     ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.071     ; 9.902      ;
+; 10.029 ; classifier:model|idx[1]     ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.902      ;
+; 10.039 ; classifier:model|acc[2][3]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.066     ; 9.897      ;
+; 10.040 ; classifier:model|acc[0][2]  ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.069     ; 9.893      ;
+; 10.041 ; classifier:model|acc[0][2]  ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.069     ; 9.892      ;
+; 10.041 ; classifier:model|acc[0][2]  ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.069     ; 9.892      ;
+; 10.048 ; classifier:model|idx[1]     ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.069     ; 9.885      ;
+; 10.060 ; classifier:model|acc[0][2]  ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.067     ; 9.875      ;
+; 10.063 ; classifier:model|idx[0]     ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.074     ; 9.865      ;
+; 10.071 ; classifier:model|idx[0]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.074     ; 9.857      ;
+; 10.083 ; classifier:model|b[0]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.072     ; 9.847      ;
+; 10.092 ; classifier:model|idx[1]     ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.070     ; 9.840      ;
+; 10.101 ; classifier:model|a[5]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.830      ;
+; 10.101 ; classifier:model|acc[2][3]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.069     ; 9.832      ;
+; 10.104 ; classifier:model|acc[0][2]  ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.068     ; 9.830      ;
+; 10.108 ; classifier:model|b[1]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.072     ; 9.822      ;
+; 10.109 ; classifier:model|acc[2][3]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.069     ; 9.824      ;
+; 10.169 ; classifier:model|idx[1]     ; classifier:model|best[3]   ; clk          ; clk         ; 20.000       ; -0.072     ; 9.761      ;
+; 10.181 ; classifier:model|acc[0][2]  ; classifier:model|best[3]   ; clk          ; clk         ; 20.000       ; -0.070     ; 9.751      ;
+; 10.182 ; classifier:model|a[0]       ; classifier:model|addr[7]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.749      ;
+; 10.200 ; classifier:model|a[3]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.731      ;
+; 10.203 ; classifier:model|idx[1]     ; classifier:model|best[2]   ; clk          ; clk         ; 20.000       ; -0.070     ; 9.729      ;
+; 10.206 ; classifier:model|idx[1]     ; classifier:model|best[0]   ; clk          ; clk         ; 20.000       ; -0.070     ; 9.726      ;
+; 10.206 ; classifier:model|acc[2][10] ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.066     ; 9.730      ;
+; 10.215 ; classifier:model|acc[0][2]  ; classifier:model|best[2]   ; clk          ; clk         ; 20.000       ; -0.068     ; 9.719      ;
+; 10.218 ; classifier:model|acc[0][2]  ; classifier:model|best[0]   ; clk          ; clk         ; 20.000       ; -0.068     ; 9.716      ;
+; 10.221 ; classifier:model|acc[4][0]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.075     ; 9.706      ;
+; 10.258 ; classifier:model|idx[1]     ; classifier:model|best[10]  ; clk          ; clk         ; 20.000       ; -0.069     ; 9.675      ;
+; 10.260 ; classifier:model|a[6]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.671      ;
+; 10.264 ; classifier:model|idx[0]     ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.071     ; 9.667      ;
+; 10.268 ; classifier:model|acc[2][10] ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.069     ; 9.665      ;
+; 10.270 ; classifier:model|acc[0][2]  ; classifier:model|best[10]  ; clk          ; clk         ; 20.000       ; -0.067     ; 9.665      ;
+; 10.276 ; classifier:model|acc[2][10] ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.069     ; 9.657      ;
+; 10.279 ; classifier:model|idx[3]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.071     ; 9.652      ;
+; 10.283 ; classifier:model|acc[4][0]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.078     ; 9.641      ;
+; 10.286 ; classifier:model|idx[1]     ; classifier:model|best[12]  ; clk          ; clk         ; 20.000       ; -0.072     ; 9.644      ;
+; 10.291 ; classifier:model|idx[1]     ; classifier:model|best[11]  ; clk          ; clk         ; 20.000       ; -0.072     ; 9.639      ;
+; 10.291 ; classifier:model|idx[0]     ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.071     ; 9.640      ;
+; 10.291 ; classifier:model|acc[4][0]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.078     ; 9.633      ;
+; 10.292 ; classifier:model|idx[0]     ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.071     ; 9.639      ;
+; 10.292 ; classifier:model|idx[0]     ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.639      ;
+; 10.298 ; classifier:model|acc[0][2]  ; classifier:model|best[12]  ; clk          ; clk         ; 20.000       ; -0.070     ; 9.634      ;
+; 10.302 ; classifier:model|acc[2][3]  ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.066     ; 9.634      ;
+; 10.303 ; classifier:model|acc[0][2]  ; classifier:model|best[11]  ; clk          ; clk         ; 20.000       ; -0.070     ; 9.629      ;
+; 10.305 ; classifier:model|a[1]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.626      ;
+; 10.311 ; classifier:model|idx[0]     ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.069     ; 9.622      ;
+; 10.315 ; classifier:model|a[4]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.616      ;
+; 10.318 ; classifier:model|a[2]       ; classifier:model|addr[7]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.613      ;
+; 10.322 ; classifier:model|acc[5][4]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.068     ; 9.612      ;
+; 10.329 ; classifier:model|acc[2][3]  ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.066     ; 9.607      ;
+; 10.330 ; classifier:model|acc[2][3]  ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.066     ; 9.606      ;
+; 10.330 ; classifier:model|acc[2][3]  ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.066     ; 9.606      ;
+; 10.341 ; classifier:model|idx[3]     ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.074     ; 9.587      ;
+; 10.346 ; classifier:model|idx[1]     ; classifier:model|winner[2] ; clk          ; clk         ; 20.000       ; -0.072     ; 9.584      ;
+; 10.349 ; classifier:model|idx[3]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.074     ; 9.579      ;
+; 10.349 ; classifier:model|acc[2][3]  ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.064     ; 9.589      ;
+; 10.355 ; classifier:model|idx[1]     ; classifier:model|best[13]  ; clk          ; clk         ; 20.000       ; -0.076     ; 9.571      ;
+; 10.355 ; classifier:model|idx[0]     ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.070     ; 9.577      ;
+; 10.358 ; classifier:model|acc[0][2]  ; classifier:model|winner[2] ; clk          ; clk         ; 20.000       ; -0.070     ; 9.574      ;
+; 10.367 ; classifier:model|acc[0][2]  ; classifier:model|best[13]  ; clk          ; clk         ; 20.000       ; -0.074     ; 9.561      ;
+; 10.371 ; classifier:model|acc[2][0]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.066     ; 9.565      ;
+; 10.372 ; classifier:model|idx[1]     ; classifier:model|best[14]  ; clk          ; clk         ; 20.000       ; -0.076     ; 9.554      ;
+; 10.376 ; classifier:model|b[3]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.072     ; 9.554      ;
+; 10.384 ; classifier:model|acc[5][4]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.547      ;
+; 10.384 ; classifier:model|acc[0][2]  ; classifier:model|best[14]  ; clk          ; clk         ; 20.000       ; -0.074     ; 9.544      ;
+; 10.392 ; classifier:model|acc[5][4]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.071     ; 9.539      ;
+; 10.393 ; classifier:model|acc[2][3]  ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.065     ; 9.544      ;
+; 10.412 ; classifier:model|idx[1]     ; classifier:model|best[7]   ; clk          ; clk         ; 20.000       ; -0.070     ; 9.520      ;
+; 10.412 ; classifier:model|idx[1]     ; classifier:model|best[8]   ; clk          ; clk         ; 20.000       ; -0.070     ; 9.520      ;
+; 10.424 ; classifier:model|acc[0][2]  ; classifier:model|best[7]   ; clk          ; clk         ; 20.000       ; -0.068     ; 9.510      ;
+; 10.424 ; classifier:model|acc[0][2]  ; classifier:model|best[8]   ; clk          ; clk         ; 20.000       ; -0.068     ; 9.510      ;
+; 10.432 ; classifier:model|idx[0]     ; classifier:model|best[3]   ; clk          ; clk         ; 20.000       ; -0.072     ; 9.498      ;
+; 10.433 ; classifier:model|acc[2][0]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.069     ; 9.500      ;
+; 10.441 ; classifier:model|acc[2][0]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.069     ; 9.492      ;
+; 10.466 ; classifier:model|idx[0]     ; classifier:model|best[2]   ; clk          ; clk         ; 20.000       ; -0.070     ; 9.466      ;
++--------+-----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Hold: 'clk'                                                                                                                                                                                  ;
++-------+-----------------------------+-------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                   ; To Node                                                                                               ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------+-------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.401 ; classifier:model|best[0]    ; classifier:model|best[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; classifier:model|best[2]    ; classifier:model|best[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; classifier:model|best[4]    ; classifier:model|best[4]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; classifier:model|best[13]   ; classifier:model|best[13]                                                                             ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; classifier:model|best[14]   ; classifier:model|best[14]                                                                             ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; classifier:model|state.MAX  ; classifier:model|state.MAX                                                                            ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; classifier:model|last       ; classifier:model|last                                                                                 ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; uart_rx:receiver|step[1]    ; uart_rx:receiver|step[1]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; uart_rx:receiver|step[2]    ; uart_rx:receiver|step[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; uart_rx:receiver|step[3]    ; uart_rx:receiver|step[3]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.401 ; uart_rx:receiver|step[0]    ; uart_rx:receiver|step[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.669      ;
+; 0.402 ; classifier:model|winner[0]  ; classifier:model|winner[0]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|winner[2]  ; classifier:model|winner[2]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|winner[3]  ; classifier:model|winner[3]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|winner[1]  ; classifier:model|winner[1]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[1]    ; classifier:model|best[1]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[3]    ; classifier:model|best[3]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[5]    ; classifier:model|best[5]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[6]    ; classifier:model|best[6]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[7]    ; classifier:model|best[7]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[8]    ; classifier:model|best[8]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[9]    ; classifier:model|best[9]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[10]   ; classifier:model|best[10]                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[11]   ; classifier:model|best[11]                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[12]   ; classifier:model|best[12]                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|best[15]   ; classifier:model|best[15]                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; uart_tx:sender|remain[0]    ; uart_tx:sender|remain[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; uart_tx:sender|remain[2]    ; uart_tx:sender|remain[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|idx[3]     ; classifier:model|idx[3]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|idx[2]     ; classifier:model|idx[2]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|idx[1]     ; classifier:model|idx[1]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.402 ; classifier:model|idx[0]     ; classifier:model|idx[0]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.669      ;
+; 0.415 ; classifier:model|addr[3]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.423      ; 1.068      ;
+; 0.419 ; classifier:model|addr[0]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.423      ; 1.072      ;
+; 0.420 ; classifier:model|addr[7]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.423      ; 1.073      ;
+; 0.426 ; classifier:model|addr[8]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.423      ; 1.079      ;
+; 0.429 ; classifier:model|addr[1]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.423      ; 1.082      ;
+; 0.430 ; classifier:model|addr[5]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.423      ; 1.083      ;
+; 0.453 ; uart_tx:sender|timer[9]     ; uart_tx:sender|timer[9]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.720      ;
+; 0.460 ; classifier:model|count[6]   ; classifier:model|count[6]                                                                             ; clk          ; clk         ; 0.000        ; 0.073      ; 0.728      ;
+; 0.461 ; classifier:model|addr[0]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a28~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.422      ; 1.113      ;
+; 0.470 ; uart_tx:sender|bits[1]      ; uart_tx:sender|bits[0]                                                                                ; clk          ; clk         ; 0.000        ; 0.072      ; 0.737      ;
+; 0.470 ; uart_tx:sender|bits[4]      ; uart_tx:sender|bits[3]                                                                                ; clk          ; clk         ; 0.000        ; 0.072      ; 0.737      ;
+; 0.471 ; uart_tx:sender|bits[2]      ; uart_tx:sender|bits[1]                                                                                ; clk          ; clk         ; 0.000        ; 0.072      ; 0.738      ;
+; 0.471 ; uart_tx:sender|bits[6]      ; uart_tx:sender|bits[5]                                                                                ; clk          ; clk         ; 0.000        ; 0.072      ; 0.738      ;
+; 0.471 ; uart_tx:sender|bits[8]      ; uart_tx:sender|bits[7]                                                                                ; clk          ; clk         ; 0.000        ; 0.072      ; 0.738      ;
+; 0.475 ; tick[12]                    ; tick[12]                                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.743      ;
+; 0.477 ; select[4]                   ; select[5]                                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.744      ;
+; 0.477 ; select[1]                   ; select[2]                                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.744      ;
+; 0.478 ; select[0]                   ; select[1]                                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.745      ;
+; 0.478 ; select[3]                   ; select[4]                                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.745      ;
+; 0.479 ; select[5]                   ; select[0]                                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.746      ;
+; 0.491 ; startup[3]                  ; uart_rx:receiver|sync                                                                                 ; clk          ; clk         ; 0.000        ; 0.073      ; 0.759      ;
+; 0.494 ; startup[3]                  ; uart_rx:receiver|meta                                                                                 ; clk          ; clk         ; 0.000        ; 0.073      ; 0.762      ;
+; 0.514 ; classifier:model|state.READ ; classifier:model|best[4]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.782      ;
+; 0.516 ; classifier:model|state.READ ; classifier:model|best[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.784      ;
+; 0.517 ; classifier:model|state.READ ; classifier:model|best[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.785      ;
+; 0.599 ; uart_tx:sender|bits[7]      ; uart_tx:sender|bits[6]                                                                                ; clk          ; clk         ; 0.000        ; 0.072      ; 0.866      ;
+; 0.607 ; select[2]                   ; select[3]                                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.874      ;
+; 0.609 ; classifier:model|winner[1]  ; classifier:model|digit[1]                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.876      ;
+; 0.610 ; classifier:model|winner[3]  ; classifier:model|digit[3]                                                                             ; clk          ; clk         ; 0.000        ; 0.072      ; 0.877      ;
+; 0.615 ; classifier:model|acc[6][15] ; classifier:model|acc[6][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.073      ; 0.883      ;
+; 0.616 ; classifier:model|acc[7][15] ; classifier:model|acc[7][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.073      ; 0.884      ;
+; 0.623 ; classifier:model|acc[4][15] ; classifier:model|acc[4][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.072      ; 0.890      ;
+; 0.628 ; classifier:model|acc[3][15] ; classifier:model|acc[3][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.072      ; 0.895      ;
+; 0.633 ; uart_rx:receiver|data[6]    ; classifier:model|b[6]                                                                                 ; clk          ; clk         ; 0.000        ; 0.073      ; 0.901      ;
+; 0.644 ; startup[1]                  ; startup[2]                                                                                            ; clk          ; clk         ; 0.000        ; 0.073      ; 0.912      ;
+; 0.648 ; startup[2]                  ; startup[3]                                                                                            ; clk          ; clk         ; 0.000        ; 0.073      ; 0.916      ;
+; 0.648 ; startup[0]                  ; startup[1]                                                                                            ; clk          ; clk         ; 0.000        ; 0.073      ; 0.916      ;
+; 0.668 ; uart_rx:receiver|data[4]    ; uart_rx:receiver|data[3]                                                                              ; clk          ; clk         ; 0.000        ; 0.073      ; 0.936      ;
+; 0.676 ; uart_tx:sender|remain[1]    ; uart_tx:sender|remain[1]                                                                              ; clk          ; clk         ; 0.000        ; 0.072      ; 0.943      ;
+; 0.690 ; uart_tx:sender|bits[3]      ; uart_tx:sender|bits[2]                                                                                ; clk          ; clk         ; 0.000        ; 0.072      ; 0.957      ;
+; 0.690 ; uart_tx:sender|bits[5]      ; uart_tx:sender|bits[4]                                                                                ; clk          ; clk         ; 0.000        ; 0.072      ; 0.957      ;
+; 0.690 ; uart_rx:receiver|meta       ; uart_rx:receiver|sync                                                                                 ; clk          ; clk         ; 0.000        ; 0.073      ; 0.958      ;
+; 0.691 ; tick[1]                     ; tick[1]                                                                                               ; clk          ; clk         ; 0.000        ; 0.073      ; 0.959      ;
+; 0.692 ; uart_tx:sender|timer[6]     ; uart_tx:sender|timer[6]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.959      ;
+; 0.692 ; uart_tx:sender|timer[8]     ; uart_tx:sender|timer[8]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.959      ;
+; 0.693 ; uart_rx:receiver|sync       ; uart_rx:receiver|valid                                                                                ; clk          ; clk         ; 0.000        ; 0.072      ; 0.960      ;
+; 0.695 ; uart_tx:sender|timer[4]     ; uart_tx:sender|timer[4]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.962      ;
+; 0.695 ; classifier:model|count[1]   ; classifier:model|count[1]                                                                             ; clk          ; clk         ; 0.000        ; 0.073      ; 0.963      ;
+; 0.695 ; classifier:model|count[3]   ; classifier:model|count[3]                                                                             ; clk          ; clk         ; 0.000        ; 0.073      ; 0.963      ;
+; 0.697 ; classifier:model|count[2]   ; classifier:model|count[2]                                                                             ; clk          ; clk         ; 0.000        ; 0.073      ; 0.965      ;
+; 0.697 ; tick[2]                     ; tick[2]                                                                                               ; clk          ; clk         ; 0.000        ; 0.073      ; 0.965      ;
+; 0.699 ; uart_tx:sender|timer[3]     ; uart_tx:sender|timer[3]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.966      ;
+; 0.699 ; uart_tx:sender|timer[5]     ; uart_tx:sender|timer[5]                                                                               ; clk          ; clk         ; 0.000        ; 0.072      ; 0.966      ;
+; 0.701 ; classifier:model|count[5]   ; classifier:model|count[5]                                                                             ; clk          ; clk         ; 0.000        ; 0.073      ; 0.969      ;
+; 0.703 ; tick[7]                     ; tick[7]                                                                                               ; clk          ; clk         ; 0.000        ; 0.073      ; 0.971      ;
+; 0.704 ; tick[6]                     ; tick[6]                                                                                               ; clk          ; clk         ; 0.000        ; 0.073      ; 0.972      ;
+; 0.704 ; tick[5]                     ; tick[5]                                                                                               ; clk          ; clk         ; 0.000        ; 0.073      ; 0.972      ;
+; 0.704 ; tick[4]                     ; tick[4]                                                                                               ; clk          ; clk         ; 0.000        ; 0.073      ; 0.972      ;
+; 0.705 ; classifier:model|acc[6][6]  ; classifier:model|acc[6][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.073      ; 0.973      ;
+; 0.705 ; classifier:model|acc[7][6]  ; classifier:model|acc[7][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.073      ; 0.973      ;
+; 0.705 ; classifier:model|acc[9][6]  ; classifier:model|acc[9][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.073      ; 0.973      ;
+; 0.705 ; tick[3]                     ; tick[3]                                                                                               ; clk          ; clk         ; 0.000        ; 0.073      ; 0.973      ;
+; 0.706 ; classifier:model|acc[3][6]  ; classifier:model|acc[3][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.973      ;
+; 0.706 ; classifier:model|acc[2][6]  ; classifier:model|acc[2][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.973      ;
+; 0.706 ; classifier:model|acc[0][6]  ; classifier:model|acc[0][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.973      ;
+; 0.706 ; classifier:model|acc[1][6]  ; classifier:model|acc[1][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.973      ;
+; 0.706 ; classifier:model|acc[5][6]  ; classifier:model|acc[5][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.973      ;
+; 0.706 ; classifier:model|acc[4][6]  ; classifier:model|acc[4][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.072      ; 0.973      ;
++-------+-----------------------------+-------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
+----------------------------------------------
+; Slow 1200mV 0C Model Metastability Summary ;
+----------------------------------------------
+The design MTBF is not calculated because there are no specified synchronizers in the design.
+Number of Synchronizer Chains Found: 1
+Shortest Synchronizer Chain: 4 Registers
+Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+Worst Case Available Settling Time: 71.180 ns
+
+
+
+
++------------------------------------+
+; Fast 1200mV 0C Model Setup Summary ;
++-------+--------+-------------------+
+; Clock ; Slack  ; End Point TNS     ;
++-------+--------+-------------------+
+; clk   ; 14.816 ; 0.000             ;
++-------+--------+-------------------+
+
+
++-----------------------------------+
+; Fast 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; clk   ; 0.150 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Fast 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Fast 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++--------------------------------------------------+
+; Fast 1200mV 0C Model Minimum Pulse Width Summary ;
++-------+-------+----------------------------------+
+; Clock ; Slack ; End Point TNS                    ;
++-------+-------+----------------------------------+
+; clk   ; 9.199 ; 0.000                            ;
++-------+-------+----------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Setup: 'clk'                                                                                                       ;
++--------+-----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                   ; To Node                    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+; 14.816 ; classifier:model|a[0]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.035     ; 5.136      ;
+; 14.893 ; classifier:model|a[2]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.034     ; 5.060      ;
+; 14.925 ; classifier:model|idx[1]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.036     ; 5.026      ;
+; 14.961 ; classifier:model|idx[1]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.039     ; 4.987      ;
+; 14.972 ; classifier:model|idx[1]     ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.039     ; 4.976      ;
+; 15.023 ; classifier:model|a[0]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.035     ; 4.929      ;
+; 15.049 ; classifier:model|a[1]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.034     ; 4.904      ;
+; 15.052 ; classifier:model|a[4]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.034     ; 4.901      ;
+; 15.059 ; classifier:model|a[5]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.034     ; 4.894      ;
+; 15.066 ; classifier:model|a[3]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.034     ; 4.887      ;
+; 15.076 ; classifier:model|idx[1]     ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.036     ; 4.875      ;
+; 15.076 ; classifier:model|idx[1]     ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.036     ; 4.875      ;
+; 15.078 ; classifier:model|idx[1]     ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.036     ; 4.873      ;
+; 15.078 ; classifier:model|idx[1]     ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.036     ; 4.873      ;
+; 15.091 ; classifier:model|idx[1]     ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.862      ;
+; 15.100 ; classifier:model|a[2]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.853      ;
+; 15.125 ; classifier:model|idx[1]     ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.828      ;
+; 15.130 ; classifier:model|idx[1]     ; classifier:model|best[3]   ; clk          ; clk         ; 20.000       ; -0.036     ; 4.821      ;
+; 15.132 ; classifier:model|acc[0][2]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.034     ; 4.821      ;
+; 15.149 ; classifier:model|idx[1]     ; classifier:model|best[2]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.804      ;
+; 15.153 ; classifier:model|idx[1]     ; classifier:model|best[0]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.800      ;
+; 15.168 ; classifier:model|idx[0]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.036     ; 4.783      ;
+; 15.168 ; classifier:model|acc[0][2]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.037     ; 4.782      ;
+; 15.179 ; classifier:model|acc[0][2]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.037     ; 4.771      ;
+; 15.199 ; classifier:model|idx[1]     ; classifier:model|best[12]  ; clk          ; clk         ; 20.000       ; -0.038     ; 4.750      ;
+; 15.204 ; classifier:model|idx[0]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.039     ; 4.744      ;
+; 15.205 ; classifier:model|idx[1]     ; classifier:model|best[10]  ; clk          ; clk         ; 20.000       ; -0.034     ; 4.748      ;
+; 15.207 ; classifier:model|idx[1]     ; classifier:model|best[11]  ; clk          ; clk         ; 20.000       ; -0.038     ; 4.742      ;
+; 15.215 ; classifier:model|idx[0]     ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.039     ; 4.733      ;
+; 15.246 ; classifier:model|idx[1]     ; classifier:model|winner[2] ; clk          ; clk         ; 20.000       ; -0.036     ; 4.705      ;
+; 15.251 ; classifier:model|a[0]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.035     ; 4.701      ;
+; 15.252 ; classifier:model|idx[1]     ; classifier:model|best[13]  ; clk          ; clk         ; 20.000       ; -0.040     ; 4.695      ;
+; 15.256 ; classifier:model|a[1]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.697      ;
+; 15.259 ; classifier:model|a[4]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.694      ;
+; 15.265 ; classifier:model|idx[1]     ; classifier:model|best[14]  ; clk          ; clk         ; 20.000       ; -0.040     ; 4.682      ;
+; 15.266 ; classifier:model|acc[2][3]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.031     ; 4.690      ;
+; 15.266 ; classifier:model|a[5]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.687      ;
+; 15.273 ; classifier:model|a[3]       ; classifier:model|addr[9]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.680      ;
+; 15.283 ; classifier:model|acc[0][2]  ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.034     ; 4.670      ;
+; 15.283 ; classifier:model|acc[0][2]  ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.670      ;
+; 15.284 ; classifier:model|idx[1]     ; classifier:model|best[7]   ; clk          ; clk         ; 20.000       ; -0.035     ; 4.668      ;
+; 15.285 ; classifier:model|acc[0][2]  ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.034     ; 4.668      ;
+; 15.285 ; classifier:model|acc[0][2]  ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.034     ; 4.668      ;
+; 15.286 ; classifier:model|idx[1]     ; classifier:model|best[8]   ; clk          ; clk         ; 20.000       ; -0.035     ; 4.666      ;
+; 15.293 ; classifier:model|acc[0][1]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.034     ; 4.660      ;
+; 15.298 ; classifier:model|acc[0][2]  ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.032     ; 4.657      ;
+; 15.302 ; classifier:model|acc[2][3]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.651      ;
+; 15.313 ; classifier:model|acc[2][3]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.640      ;
+; 15.319 ; classifier:model|idx[0]     ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.036     ; 4.632      ;
+; 15.319 ; classifier:model|idx[0]     ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.036     ; 4.632      ;
+; 15.321 ; classifier:model|idx[0]     ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.036     ; 4.630      ;
+; 15.321 ; classifier:model|idx[0]     ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.036     ; 4.630      ;
+; 15.328 ; classifier:model|a[2]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.625      ;
+; 15.329 ; classifier:model|acc[0][1]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.037     ; 4.621      ;
+; 15.332 ; classifier:model|acc[0][2]  ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.032     ; 4.623      ;
+; 15.334 ; classifier:model|idx[0]     ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.619      ;
+; 15.337 ; classifier:model|acc[0][2]  ; classifier:model|best[3]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.616      ;
+; 15.340 ; classifier:model|acc[0][1]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.037     ; 4.610      ;
+; 15.356 ; classifier:model|acc[0][2]  ; classifier:model|best[2]   ; clk          ; clk         ; 20.000       ; -0.032     ; 4.599      ;
+; 15.360 ; classifier:model|acc[0][2]  ; classifier:model|best[0]   ; clk          ; clk         ; 20.000       ; -0.032     ; 4.595      ;
+; 15.368 ; classifier:model|idx[0]     ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.585      ;
+; 15.370 ; classifier:model|a[6]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.034     ; 4.583      ;
+; 15.373 ; classifier:model|idx[0]     ; classifier:model|best[3]   ; clk          ; clk         ; 20.000       ; -0.036     ; 4.578      ;
+; 15.376 ; classifier:model|idx[3]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.036     ; 4.575      ;
+; 15.377 ; classifier:model|acc[5][4]  ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.033     ; 4.577      ;
+; 15.392 ; classifier:model|idx[0]     ; classifier:model|best[2]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.561      ;
+; 15.396 ; classifier:model|idx[0]     ; classifier:model|best[0]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.557      ;
+; 15.406 ; classifier:model|acc[0][2]  ; classifier:model|best[12]  ; clk          ; clk         ; 20.000       ; -0.036     ; 4.545      ;
+; 15.412 ; classifier:model|idx[3]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.039     ; 4.536      ;
+; 15.412 ; classifier:model|acc[0][2]  ; classifier:model|best[10]  ; clk          ; clk         ; 20.000       ; -0.032     ; 4.543      ;
+; 15.413 ; classifier:model|acc[5][4]  ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.036     ; 4.538      ;
+; 15.414 ; classifier:model|acc[0][2]  ; classifier:model|best[11]  ; clk          ; clk         ; 20.000       ; -0.036     ; 4.537      ;
+; 15.417 ; classifier:model|acc[2][3]  ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.031     ; 4.539      ;
+; 15.417 ; classifier:model|acc[2][3]  ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.031     ; 4.539      ;
+; 15.419 ; classifier:model|acc[2][3]  ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.031     ; 4.537      ;
+; 15.419 ; classifier:model|acc[2][3]  ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.031     ; 4.537      ;
+; 15.423 ; classifier:model|idx[3]     ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.039     ; 4.525      ;
+; 15.424 ; classifier:model|acc[5][4]  ; classifier:model|best[6]   ; clk          ; clk         ; 20.000       ; -0.036     ; 4.527      ;
+; 15.432 ; classifier:model|acc[2][3]  ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.029     ; 4.526      ;
+; 15.442 ; classifier:model|idx[0]     ; classifier:model|best[12]  ; clk          ; clk         ; 20.000       ; -0.038     ; 4.507      ;
+; 15.444 ; classifier:model|acc[0][1]  ; classifier:model|winner[3] ; clk          ; clk         ; 20.000       ; -0.034     ; 4.509      ;
+; 15.444 ; classifier:model|acc[0][1]  ; classifier:model|best[1]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.509      ;
+; 15.446 ; classifier:model|acc[0][1]  ; classifier:model|winner[1] ; clk          ; clk         ; 20.000       ; -0.034     ; 4.507      ;
+; 15.446 ; classifier:model|acc[0][1]  ; classifier:model|best[15]  ; clk          ; clk         ; 20.000       ; -0.034     ; 4.507      ;
+; 15.448 ; classifier:model|idx[0]     ; classifier:model|best[10]  ; clk          ; clk         ; 20.000       ; -0.034     ; 4.505      ;
+; 15.448 ; classifier:model|idx[2]     ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.036     ; 4.503      ;
+; 15.450 ; classifier:model|idx[0]     ; classifier:model|best[11]  ; clk          ; clk         ; 20.000       ; -0.038     ; 4.499      ;
+; 15.453 ; classifier:model|acc[0][2]  ; classifier:model|winner[2] ; clk          ; clk         ; 20.000       ; -0.034     ; 4.500      ;
+; 15.457 ; classifier:model|b[1]       ; classifier:model|addr[10]  ; clk          ; clk         ; 20.000       ; -0.035     ; 4.495      ;
+; 15.459 ; classifier:model|acc[0][1]  ; classifier:model|best[4]   ; clk          ; clk         ; 20.000       ; -0.032     ; 4.496      ;
+; 15.459 ; classifier:model|acc[2][10] ; classifier:model|winner[0] ; clk          ; clk         ; 20.000       ; -0.031     ; 4.497      ;
+; 15.459 ; classifier:model|acc[0][2]  ; classifier:model|best[13]  ; clk          ; clk         ; 20.000       ; -0.038     ; 4.490      ;
+; 15.466 ; classifier:model|acc[2][3]  ; classifier:model|best[9]   ; clk          ; clk         ; 20.000       ; -0.029     ; 4.492      ;
+; 15.471 ; classifier:model|acc[2][3]  ; classifier:model|best[3]   ; clk          ; clk         ; 20.000       ; -0.031     ; 4.485      ;
+; 15.472 ; classifier:model|acc[0][2]  ; classifier:model|best[14]  ; clk          ; clk         ; 20.000       ; -0.038     ; 4.477      ;
+; 15.484 ; classifier:model|a[1]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.469      ;
+; 15.484 ; classifier:model|idx[2]     ; classifier:model|best[5]   ; clk          ; clk         ; 20.000       ; -0.039     ; 4.464      ;
+; 15.487 ; classifier:model|a[4]       ; classifier:model|addr[8]   ; clk          ; clk         ; 20.000       ; -0.034     ; 4.466      ;
+; 15.489 ; classifier:model|idx[0]     ; classifier:model|winner[2] ; clk          ; clk         ; 20.000       ; -0.036     ; 4.462      ;
+; 15.490 ; classifier:model|acc[2][3]  ; classifier:model|best[2]   ; clk          ; clk         ; 20.000       ; -0.029     ; 4.468      ;
++--------+-----------------------------+----------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Hold: 'clk'                                                                                                                                                                                  ;
++-------+-----------------------------+-------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                   ; To Node                                                                                               ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------+-------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.150 ; classifier:model|addr[3]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.223      ; 0.477      ;
+; 0.156 ; classifier:model|addr[0]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.223      ; 0.483      ;
+; 0.156 ; classifier:model|addr[7]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.223      ; 0.483      ;
+; 0.158 ; classifier:model|addr[8]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.223      ; 0.485      ;
+; 0.162 ; classifier:model|addr[5]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.223      ; 0.489      ;
+; 0.164 ; classifier:model|addr[1]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a32~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.223      ; 0.491      ;
+; 0.174 ; classifier:model|addr[0]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a28~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.222      ; 0.500      ;
+; 0.186 ; classifier:model|best[13]   ; classifier:model|best[13]                                                                             ; clk          ; clk         ; 0.000        ; 0.037      ; 0.307      ;
+; 0.186 ; classifier:model|best[14]   ; classifier:model|best[14]                                                                             ; clk          ; clk         ; 0.000        ; 0.037      ; 0.307      ;
+; 0.186 ; uart_rx:receiver|step[1]    ; uart_rx:receiver|step[1]                                                                              ; clk          ; clk         ; 0.000        ; 0.037      ; 0.307      ;
+; 0.186 ; uart_rx:receiver|step[2]    ; uart_rx:receiver|step[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.037      ; 0.307      ;
+; 0.186 ; uart_rx:receiver|step[3]    ; uart_rx:receiver|step[3]                                                                              ; clk          ; clk         ; 0.000        ; 0.037      ; 0.307      ;
+; 0.186 ; uart_rx:receiver|step[0]    ; uart_rx:receiver|step[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.037      ; 0.307      ;
+; 0.187 ; classifier:model|winner[0]  ; classifier:model|winner[0]                                                                            ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|winner[2]  ; classifier:model|winner[2]                                                                            ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|winner[3]  ; classifier:model|winner[3]                                                                            ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|winner[1]  ; classifier:model|winner[1]                                                                            ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[0]    ; classifier:model|best[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[1]    ; classifier:model|best[1]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[2]    ; classifier:model|best[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[3]    ; classifier:model|best[3]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[4]    ; classifier:model|best[4]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[5]    ; classifier:model|best[5]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[6]    ; classifier:model|best[6]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[7]    ; classifier:model|best[7]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[8]    ; classifier:model|best[8]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[9]    ; classifier:model|best[9]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[10]   ; classifier:model|best[10]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[11]   ; classifier:model|best[11]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[12]   ; classifier:model|best[12]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|best[15]   ; classifier:model|best[15]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; uart_tx:sender|remain[0]    ; uart_tx:sender|remain[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; uart_tx:sender|remain[2]    ; uart_tx:sender|remain[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|idx[3]     ; classifier:model|idx[3]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|state.MAX  ; classifier:model|state.MAX                                                                            ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|idx[2]     ; classifier:model|idx[2]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|idx[1]     ; classifier:model|idx[1]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|idx[0]     ; classifier:model|idx[0]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.187 ; classifier:model|last       ; classifier:model|last                                                                                 ; clk          ; clk         ; 0.000        ; 0.036      ; 0.307      ;
+; 0.194 ; uart_tx:sender|bits[1]      ; uart_tx:sender|bits[0]                                                                                ; clk          ; clk         ; 0.000        ; 0.036      ; 0.314      ;
+; 0.194 ; uart_tx:sender|bits[2]      ; uart_tx:sender|bits[1]                                                                                ; clk          ; clk         ; 0.000        ; 0.036      ; 0.314      ;
+; 0.194 ; uart_tx:sender|bits[4]      ; uart_tx:sender|bits[3]                                                                                ; clk          ; clk         ; 0.000        ; 0.036      ; 0.314      ;
+; 0.194 ; uart_tx:sender|bits[6]      ; uart_tx:sender|bits[5]                                                                                ; clk          ; clk         ; 0.000        ; 0.036      ; 0.314      ;
+; 0.194 ; uart_tx:sender|bits[8]      ; uart_tx:sender|bits[7]                                                                                ; clk          ; clk         ; 0.000        ; 0.036      ; 0.314      ;
+; 0.196 ; uart_tx:sender|timer[9]     ; uart_tx:sender|timer[9]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.316      ;
+; 0.197 ; select[4]                   ; select[5]                                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.317      ;
+; 0.197 ; select[1]                   ; select[2]                                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.317      ;
+; 0.198 ; select[0]                   ; select[1]                                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.318      ;
+; 0.198 ; select[3]                   ; select[4]                                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.318      ;
+; 0.199 ; select[5]                   ; select[0]                                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.319      ;
+; 0.201 ; classifier:model|count[6]   ; classifier:model|count[6]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.321      ;
+; 0.207 ; tick[12]                    ; tick[12]                                                                                              ; clk          ; clk         ; 0.000        ; 0.037      ; 0.328      ;
+; 0.221 ; startup[3]                  ; uart_rx:receiver|sync                                                                                 ; clk          ; clk         ; 0.000        ; 0.037      ; 0.342      ;
+; 0.223 ; startup[3]                  ; uart_rx:receiver|meta                                                                                 ; clk          ; clk         ; 0.000        ; 0.037      ; 0.344      ;
+; 0.234 ; classifier:model|state.READ ; classifier:model|best[0]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.354      ;
+; 0.234 ; classifier:model|state.READ ; classifier:model|best[4]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.354      ;
+; 0.237 ; classifier:model|state.READ ; classifier:model|best[2]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.357      ;
+; 0.253 ; uart_tx:sender|bits[7]      ; uart_tx:sender|bits[6]                                                                                ; clk          ; clk         ; 0.000        ; 0.036      ; 0.373      ;
+; 0.258 ; select[2]                   ; select[3]                                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.378      ;
+; 0.258 ; classifier:model|winner[3]  ; classifier:model|digit[3]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.378      ;
+; 0.258 ; classifier:model|winner[1]  ; classifier:model|digit[1]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.378      ;
+; 0.262 ; classifier:model|acc[6][15] ; classifier:model|acc[6][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.036      ; 0.382      ;
+; 0.263 ; classifier:model|acc[7][15] ; classifier:model|acc[7][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.036      ; 0.383      ;
+; 0.264 ; classifier:model|acc[4][15] ; classifier:model|acc[4][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.037      ; 0.385      ;
+; 0.265 ; startup[1]                  ; startup[2]                                                                                            ; clk          ; clk         ; 0.000        ; 0.037      ; 0.386      ;
+; 0.266 ; classifier:model|acc[3][15] ; classifier:model|acc[3][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.036      ; 0.386      ;
+; 0.269 ; uart_rx:receiver|data[6]    ; classifier:model|b[6]                                                                                 ; clk          ; clk         ; 0.000        ; 0.036      ; 0.389      ;
+; 0.269 ; startup[2]                  ; startup[3]                                                                                            ; clk          ; clk         ; 0.000        ; 0.037      ; 0.390      ;
+; 0.269 ; startup[0]                  ; startup[1]                                                                                            ; clk          ; clk         ; 0.000        ; 0.037      ; 0.390      ;
+; 0.279 ; uart_rx:receiver|data[4]    ; uart_rx:receiver|data[3]                                                                              ; clk          ; clk         ; 0.000        ; 0.037      ; 0.400      ;
+; 0.283 ; uart_tx:sender|remain[1]    ; uart_tx:sender|remain[1]                                                                              ; clk          ; clk         ; 0.000        ; 0.036      ; 0.403      ;
+; 0.295 ; uart_tx:sender|bits[3]      ; uart_tx:sender|bits[2]                                                                                ; clk          ; clk         ; 0.000        ; 0.036      ; 0.415      ;
+; 0.295 ; uart_rx:receiver|meta       ; uart_rx:receiver|sync                                                                                 ; clk          ; clk         ; 0.000        ; 0.037      ; 0.416      ;
+; 0.296 ; uart_tx:sender|bits[5]      ; uart_tx:sender|bits[4]                                                                                ; clk          ; clk         ; 0.000        ; 0.036      ; 0.416      ;
+; 0.297 ; uart_tx:sender|timer[8]     ; uart_tx:sender|timer[8]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.417      ;
+; 0.297 ; uart_rx:receiver|sync       ; uart_rx:receiver|valid                                                                                ; clk          ; clk         ; 0.000        ; 0.036      ; 0.417      ;
+; 0.297 ; tick[1]                     ; tick[1]                                                                                               ; clk          ; clk         ; 0.000        ; 0.037      ; 0.418      ;
+; 0.298 ; uart_tx:sender|timer[6]     ; uart_tx:sender|timer[6]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.418      ;
+; 0.299 ; uart_tx:sender|timer[4]     ; uart_tx:sender|timer[4]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.419      ;
+; 0.299 ; classifier:model|count[1]   ; classifier:model|count[1]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.419      ;
+; 0.299 ; tick[2]                     ; tick[2]                                                                                               ; clk          ; clk         ; 0.000        ; 0.037      ; 0.420      ;
+; 0.300 ; uart_tx:sender|timer[3]     ; uart_tx:sender|timer[3]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.420      ;
+; 0.300 ; classifier:model|count[2]   ; classifier:model|count[2]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.420      ;
+; 0.300 ; classifier:model|count[3]   ; classifier:model|count[3]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.420      ;
+; 0.301 ; uart_tx:sender|timer[5]     ; uart_tx:sender|timer[5]                                                                               ; clk          ; clk         ; 0.000        ; 0.036      ; 0.421      ;
+; 0.301 ; uart_rx:receiver|sync       ; uart_rx:receiver|frame_error                                                                          ; clk          ; clk         ; 0.000        ; 0.036      ; 0.421      ;
+; 0.303 ; classifier:model|addr[7]    ; classifier:model|altsyncram:rom_rtl_0|altsyncram_r571:auto_generated|ram_block1a36~porta_address_reg0 ; clk          ; clk         ; 0.000        ; 0.223      ; 0.630      ;
+; 0.303 ; tick[7]                     ; tick[7]                                                                                               ; clk          ; clk         ; 0.000        ; 0.037      ; 0.424      ;
+; 0.303 ; tick[6]                     ; tick[6]                                                                                               ; clk          ; clk         ; 0.000        ; 0.037      ; 0.424      ;
+; 0.303 ; tick[5]                     ; tick[5]                                                                                               ; clk          ; clk         ; 0.000        ; 0.037      ; 0.424      ;
+; 0.304 ; classifier:model|acc[9][15] ; classifier:model|acc[9][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.037      ; 0.425      ;
+; 0.304 ; classifier:model|acc[0][15] ; classifier:model|acc[0][15]                                                                           ; clk          ; clk         ; 0.000        ; 0.037      ; 0.425      ;
+; 0.304 ; classifier:model|acc[0][6]  ; classifier:model|acc[0][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.037      ; 0.425      ;
+; 0.304 ; classifier:model|acc[4][6]  ; classifier:model|acc[4][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.037      ; 0.425      ;
+; 0.304 ; classifier:model|acc[9][6]  ; classifier:model|acc[9][6]                                                                            ; clk          ; clk         ; 0.000        ; 0.037      ; 0.425      ;
+; 0.304 ; classifier:model|count[5]   ; classifier:model|count[5]                                                                             ; clk          ; clk         ; 0.000        ; 0.036      ; 0.424      ;
+; 0.304 ; tick[11]                    ; tick[11]                                                                                              ; clk          ; clk         ; 0.000        ; 0.037      ; 0.425      ;
+; 0.304 ; tick[9]                     ; tick[9]                                                                                               ; clk          ; clk         ; 0.000        ; 0.037      ; 0.425      ;
+; 0.304 ; tick[4]                     ; tick[4]                                                                                               ; clk          ; clk         ; 0.000        ; 0.037      ; 0.425      ;
+; 0.304 ; tick[3]                     ; tick[3]                                                                                               ; clk          ; clk         ; 0.000        ; 0.037      ; 0.425      ;
++-------+-----------------------------+-------------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
+----------------------------------------------
+; Fast 1200mV 0C Model Metastability Summary ;
+----------------------------------------------
+The design MTBF is not calculated because there are no specified synchronizers in the design.
+Number of Synchronizer Chains Found: 1
+Shortest Synchronizer Chain: 4 Registers
+Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+Worst Case Available Settling Time: 75.894 ns
+
+
+
+
++-----------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                         ;
++------------------+-------+-------+----------+---------+---------------------+
+; Clock            ; Setup ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+-------+-------+----------+---------+---------------------+
+; Worst-case Slack ; 7.630 ; 0.150 ; N/A      ; N/A     ; 9.199               ;
+;  clk             ; 7.630 ; 0.150 ; N/A      ; N/A     ; 9.199               ;
+; Design-wide TNS  ; 0.0   ; 0.0   ; 0.0      ; 0.0     ; 0.0                 ;
+;  clk             ; 0.000 ; 0.000 ; N/A      ; N/A     ; 0.000               ;
++------------------+-------+-------+----------+---------+---------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Board Trace Model Assignments                                                                                                                                                                                                                                                                                                                                                                                    ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; Pin           ; I/O Standard ; Near Tline Length ; Near Tline L per Length ; Near Tline C per Length ; Near Series R ; Near Differential R ; Near Pull-up R ; Near Pull-down R ; Near C ; Far Tline Length ; Far Tline L per Length ; Far Tline C per Length ; Far Series R ; Far Pull-up R ; Far Pull-down R ; Far C ; Termination Voltage ; Far Differential R ; EBD File Name ; EBD Signal Name ; EBD Far-end ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; tx            ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; seg[0]        ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; seg[1]        ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; seg[2]        ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; seg[3]        ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; seg[4]        ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; seg[5]        ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; seg[6]        ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; seg[7]        ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; sel_n[0]      ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; sel_n[1]      ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; sel_n[2]      ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; sel_n[3]      ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; sel_n[4]      ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; sel_n[5]      ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_DCLK~ ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_nCEO~ ; 3.3-V LVTTL  ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+
+
++----------------------------------------------------------------------------+
+; Input Transition Times                                                     ;
++-------------------------+--------------+-----------------+-----------------+
+; Pin                     ; I/O Standard ; 10-90 Rise Time ; 90-10 Fall Time ;
++-------------------------+--------------+-----------------+-----------------+
+; clk                     ; 3.3-V LVTTL  ; 2640 ps         ; 2640 ps         ;
+; rx                      ; 3.3-V LVTTL  ; 2640 ps         ; 2640 ps         ;
+; key_n                   ; 3.3-V LVTTL  ; 2640 ps         ; 2640 ps         ;
+; ~ALTERA_ASDO_DATA1~     ; 3.3-V LVTTL  ; 2640 ps         ; 2640 ps         ;
+; ~ALTERA_FLASH_nCE_nCSO~ ; 3.3-V LVTTL  ; 2640 ps         ; 2640 ps         ;
+; ~ALTERA_DATA0~          ; 3.3-V LVTTL  ; 2640 ps         ; 2640 ps         ;
++-------------------------+--------------+-----------------+-----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Slow 1200mv 0c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; tx            ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 6.38e-09 V                   ; 3.13 V              ; -0.117 V            ; 0.15 V                               ; 0.263 V                              ; 6.31e-10 s                  ; 4.46e-10 s                  ; No                         ; No                         ; 3.08 V                      ; 6.38e-09 V                  ; 3.13 V             ; -0.117 V           ; 0.15 V                              ; 0.263 V                             ; 6.31e-10 s                 ; 4.46e-10 s                 ; No                        ; No                        ;
+; seg[0]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; seg[1]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; seg[2]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; seg[3]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; seg[4]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; seg[5]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; seg[6]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; seg[7]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; sel_n[0]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; sel_n[1]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; sel_n[2]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 6.38e-09 V                   ; 3.13 V              ; -0.117 V            ; 0.15 V                               ; 0.263 V                              ; 6.31e-10 s                  ; 4.46e-10 s                  ; No                         ; No                         ; 3.08 V                      ; 6.38e-09 V                  ; 3.13 V             ; -0.117 V           ; 0.15 V                              ; 0.263 V                             ; 6.31e-10 s                 ; 4.46e-10 s                 ; No                        ; No                        ;
+; sel_n[3]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; sel_n[4]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.09 V              ; -0.011 V            ; 0.196 V                              ; 0.301 V                              ; 4.93e-09 s                  ; 3.56e-09 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.09 V             ; -0.011 V           ; 0.196 V                             ; 0.301 V                             ; 4.93e-09 s                 ; 3.56e-09 s                 ; Yes                       ; Yes                       ;
+; sel_n[5]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 8.89e-09 V                   ; 3.12 V              ; -0.11 V             ; 0.153 V                              ; 0.272 V                              ; 6.41e-10 s                  ; 4.57e-10 s                  ; No                         ; Yes                        ; 3.08 V                      ; 8.89e-09 V                  ; 3.12 V             ; -0.11 V            ; 0.153 V                             ; 0.272 V                             ; 6.41e-10 s                 ; 4.57e-10 s                 ; No                        ; Yes                       ;
+; ~ALTERA_DCLK~ ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 3.51e-09 V                   ; 3.18 V              ; -0.157 V            ; 0.147 V                              ; 0.259 V                              ; 2.81e-10 s                  ; 2.53e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 3.51e-09 V                  ; 3.18 V             ; -0.157 V           ; 0.147 V                             ; 0.259 V                             ; 2.81e-10 s                 ; 2.53e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_nCEO~ ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 6.38e-09 V                   ; 3.12 V              ; -0.0818 V           ; 0.205 V                              ; 0.244 V                              ; 8.86e-10 s                  ; 6.56e-10 s                  ; No                         ; No                         ; 3.08 V                      ; 6.38e-09 V                  ; 3.12 V             ; -0.0818 V          ; 0.205 V                             ; 0.244 V                             ; 8.86e-10 s                 ; 6.56e-10 s                 ; No                        ; No                        ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Slow 1200mv 85c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; tx            ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 5.04e-07 V                   ; 3.11 V              ; -0.0624 V           ; 0.233 V                              ; 0.172 V                              ; 6.86e-10 s                  ; 6.33e-10 s                  ; Yes                        ; No                         ; 3.08 V                      ; 5.04e-07 V                  ; 3.11 V             ; -0.0624 V          ; 0.233 V                             ; 0.172 V                             ; 6.86e-10 s                 ; 6.33e-10 s                 ; Yes                       ; No                        ;
+; seg[0]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; seg[1]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; seg[2]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; seg[3]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; seg[4]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; seg[5]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; seg[6]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; seg[7]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; sel_n[0]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; sel_n[1]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; sel_n[2]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 5.04e-07 V                   ; 3.11 V              ; -0.0624 V           ; 0.233 V                              ; 0.172 V                              ; 6.86e-10 s                  ; 6.33e-10 s                  ; Yes                        ; No                         ; 3.08 V                      ; 5.04e-07 V                  ; 3.11 V             ; -0.0624 V          ; 0.233 V                             ; 0.172 V                             ; 6.86e-10 s                 ; 6.33e-10 s                 ; Yes                       ; No                        ;
+; sel_n[3]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; sel_n[4]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.08 V              ; -0.00457 V          ; 0.185 V                              ; 0.21 V                               ; 5.8e-09 s                   ; 4.46e-09 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.08 V             ; -0.00457 V         ; 0.185 V                             ; 0.21 V                              ; 5.8e-09 s                  ; 4.46e-09 s                 ; Yes                       ; Yes                       ;
+; sel_n[5]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 7.5e-07 V                    ; 3.11 V              ; -0.0503 V           ; 0.122 V                              ; 0.172 V                              ; 7.08e-10 s                  ; 6.43e-10 s                  ; Yes                        ; Yes                        ; 3.08 V                      ; 7.5e-07 V                   ; 3.11 V             ; -0.0503 V          ; 0.122 V                             ; 0.172 V                             ; 7.08e-10 s                 ; 6.43e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 2.6e-07 V                    ; 3.13 V              ; -0.103 V            ; 0.165 V                              ; 0.134 V                              ; 3.14e-10 s                  ; 4.05e-10 s                  ; Yes                        ; No                         ; 3.08 V                      ; 2.6e-07 V                   ; 3.13 V             ; -0.103 V           ; 0.165 V                             ; 0.134 V                             ; 3.14e-10 s                 ; 4.05e-10 s                 ; Yes                       ; No                        ;
+; ~ALTERA_nCEO~ ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.08 V                       ; 5.04e-07 V                   ; 3.11 V              ; -0.0469 V           ; 0.191 V                              ; 0.215 V                              ; 1.08e-09 s                  ; 8.62e-10 s                  ; Yes                        ; No                         ; 3.08 V                      ; 5.04e-07 V                  ; 3.11 V             ; -0.0469 V          ; 0.191 V                             ; 0.215 V                             ; 1.08e-09 s                 ; 8.62e-10 s                 ; Yes                       ; No                        ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Fast 1200mv 0c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; tx            ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.25e-07 V                   ; 3.6 V               ; -0.127 V            ; 0.302 V                              ; 0.21 V                               ; 4.55e-10 s                  ; 4.11e-10 s                  ; No                         ; No                         ; 3.46 V                      ; 1.25e-07 V                  ; 3.6 V              ; -0.127 V           ; 0.302 V                             ; 0.21 V                              ; 4.55e-10 s                 ; 4.11e-10 s                 ; No                        ; No                        ;
+; seg[0]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; seg[1]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; seg[2]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; seg[3]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; seg[4]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; seg[5]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; seg[6]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; seg[7]        ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; sel_n[0]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; sel_n[1]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; sel_n[2]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.25e-07 V                   ; 3.6 V               ; -0.127 V            ; 0.302 V                              ; 0.21 V                               ; 4.55e-10 s                  ; 4.11e-10 s                  ; No                         ; No                         ; 3.46 V                      ; 1.25e-07 V                  ; 3.6 V              ; -0.127 V           ; 0.302 V                             ; 0.21 V                              ; 4.55e-10 s                 ; 4.11e-10 s                 ; No                        ; No                        ;
+; sel_n[3]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; sel_n[4]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.48 V              ; -0.0173 V           ; 0.356 V                              ; 0.324 V                              ; 3.89e-09 s                  ; 3.06e-09 s                  ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.48 V             ; -0.0173 V          ; 0.356 V                             ; 0.324 V                             ; 3.89e-09 s                 ; 3.06e-09 s                 ; No                        ; No                        ;
+; sel_n[5]      ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.85e-07 V                   ; 3.57 V              ; -0.141 V            ; 0.301 V                              ; 0.239 V                              ; 4.61e-10 s                  ; 4.2e-10 s                   ; No                         ; No                         ; 3.46 V                      ; 1.85e-07 V                  ; 3.57 V             ; -0.141 V           ; 0.301 V                             ; 0.239 V                             ; 4.61e-10 s                 ; 4.2e-10 s                  ; No                        ; No                        ;
+; ~ALTERA_DCLK~ ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 6.54e-08 V                   ; 3.66 V              ; -0.26 V             ; 0.41 V                               ; 0.32 V                               ; 1.57e-10 s                  ; 2.15e-10 s                  ; No                         ; Yes                        ; 3.46 V                      ; 6.54e-08 V                  ; 3.66 V             ; -0.26 V            ; 0.41 V                              ; 0.32 V                              ; 1.57e-10 s                 ; 2.15e-10 s                 ; No                        ; Yes                       ;
+; ~ALTERA_nCEO~ ; 3.3-V LVTTL  ; 0 s                 ; 0 s                 ; 3.46 V                       ; 1.25e-07 V                   ; 3.57 V              ; -0.0855 V           ; 0.315 V                              ; 0.175 V                              ; 6.79e-10 s                  ; 6.15e-10 s                  ; No                         ; No                         ; 3.46 V                      ; 1.25e-07 V                  ; 3.57 V             ; -0.0855 V          ; 0.315 V                             ; 0.175 V                             ; 6.79e-10 s                 ; 6.15e-10 s                 ; No                        ; No                        ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; clk        ; clk      ; 39978    ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; clk        ; clk      ; 39978    ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No non-DPA dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths Summary                    ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 0     ; 0    ;
+; Unconstrained Input Port Paths  ; 0     ; 0    ;
+; Unconstrained Output Ports      ; 0     ; 0    ;
+; Unconstrained Output Port Paths ; 0     ; 0    ;
++---------------------------------+-------+------+
+
+
++-------------------------------------+
+; Clock Status Summary                ;
++--------+-------+------+-------------+
+; Target ; Clock ; Type ; Status      ;
++--------+-------+------+-------------+
+; clk    ; clk   ; Base ; Constrained ;
++--------+-------+------+-------------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 21.1.1 Build 850 06/23/2022 SJ Lite Edition
+    Info: Processing started: Mon Dec 14 14:24:53 2026
+Info: Command: quartus_sta digit -c digit
+Info: qsta_default_script.tcl version: #1
+Info (20032): Parallel compilation is enabled and will use up to 4 processors
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (332104): Reading SDC File: 'board/timing.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Info (332146): Worst-case setup slack is 7.630
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     7.630               0.000 clk 
+Info (332146): Worst-case hold slack is 0.440
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.440               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.594
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.594               0.000 clk 
+Info (332114): Report Metastability: Found 1 synchronizer chains.
+    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+    Info (332114): Number of Synchronizer Chains Found: 1
+    Info (332114): Shortest Synchronizer Chain: 4 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+    Info (332114): Worst Case Available Settling Time: 70.590 ns
+    Info (332114): 
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 8.531
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     8.531               0.000 clk 
+Info (332146): Worst-case hold slack is 0.401
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.401               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.596
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.596               0.000 clk 
+Info (332114): Report Metastability: Found 1 synchronizer chains.
+    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+    Info (332114): Number of Synchronizer Chains Found: 1
+    Info (332114): Shortest Synchronizer Chain: 4 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+    Info (332114): Worst Case Available Settling Time: 71.180 ns
+    Info (332114): 
+Info: Analyzing Fast 1200mV 0C Model
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 14.816
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):    14.816               0.000 clk 
+Info (332146): Worst-case hold slack is 0.150
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.150               0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.199
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.199               0.000 clk 
+Info (332114): Report Metastability: Found 1 synchronizer chains.
+    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.
+    Info (332114): Number of Synchronizer Chains Found: 1
+    Info (332114): Shortest Synchronizer Chain: 4 Registers
+    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000
+    Info (332114): Worst Case Available Settling Time: 75.894 ns
+    Info (332114): 
+Info (332101): Design is fully constrained for setup requirements
+Info (332101): Design is fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 561 megabytes
+    Info: Processing ended: Mon Dec 14 14:24:54 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

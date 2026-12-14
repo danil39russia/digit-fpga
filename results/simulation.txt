@@ -1,0 +1,36 @@
+PASS core: 2722 rows, all logits and decisions, overflow, error, CRLF
+tests/core_tb.sv:44: $finish called at 616042 (1s)
+PASS UART 115200, 1..9, CP1251, blank, scan of all six positions
+tests/uart_tb.sv:58: $finish called at 13946840 (1s)
+PASS UART: 395/395 replies match INT8
+tests/uart_all.sv:54: $finish called at 1061794499000 (1ps)
+=== top ===
+
+   Number of wires:                742
+   Number of wire bits:           1374
+   Number of public wires:          62
+   Number of public wire bits:     484
+   Number of ports:                  6
+   Number of port bits:             18
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1227
+     $_DFFE_PP_                     64
+     $_DFF_P_                       15
+     $_SDFFE_PN0N_                   5
+     $_SDFFE_PN0P_                 195
+     $_SDFFE_PN1N_                   1
+     $_SDFFE_PN1P_                  10
+     $_SDFF_PN0_                    15
+     $_SDFF_PN1_                     2
+     $_SDFF_PP0_                     2
+     $__M9K_ALTSYNCRAM_SINGLEPORT_FULL     20
+     $lut                          895
+     $scopeinfo                      3
+
+Warnings: 2 unique messages, 2 total
+Warnings: 1 experimental features used (not excluded with -x).
+End of script. Logfile hash: 55639ace5f, CPU: user 0.47s system 0.04s, MEM: 36.71 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 28% 1x abc (0 sec), 19% 23x opt_clean (0 sec), ...
